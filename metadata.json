@@ -1,0 +1,5 @@
+{
+  "name": "یاری وشەکان لەلایەن  ئەندازیار بیلال",
+  "description": "A two-player, turn-based word game where players name items from a category (city, food, car) starting with a given letter. The answers are validated by AI.",
+  "requestFramePermissions": []
+}
